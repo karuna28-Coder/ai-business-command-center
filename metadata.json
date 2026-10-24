@@ -1,0 +1,8 @@
+{
+  "name": "NexusOS — AI Business Command Center",
+  "description": "Enterprise multi-agent AI Business Command Center featuring DAG workflow orchestration, human approval gates, RAG, durable memory, observability, SRE monitoring, distributed cluster coordination, and transactional event-driven architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

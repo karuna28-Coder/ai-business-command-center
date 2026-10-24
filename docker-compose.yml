@@ -1,0 +1,20 @@
+version: '3.9'
+services:
+  command-center-node-1:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DISTRIBUTED_MODE=true
+      - CLUSTER_NODE_ID=node-primary-1
+      - CLUSTER_EXECUTION_MODE=DISTRIBUTED_DB_COORDINATED
+      - EVENT_BUS_PROVIDER=database_durable
+      - EVENT_OUTBOX_ENABLED=true
+      - EVENT_OUTBOX_POLL_INTERVAL_MS=1000
+      - EVENT_OUTBOX_BATCH_SIZE=50
+      - EVENT_MAX_DELIVERY_ATTEMPTS=5
+      - EVENT_BACKPRESSURE_LIMIT=1000
+      - EVENT_CONSUMER_CONCURRENCY=4
+      - EVENT_CONSUMER_TIMEOUT_MS=30000

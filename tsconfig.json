@@ -1,0 +1,63 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "include": [
+    "server.ts",
+    "vite.config.ts",
+    "src/types.ts",
+    "src/main.tsx",
+    "src/App.tsx",
+    "src/config/clientConfig.ts",
+    "src/config/envConfig.ts",
+    "src/config/environment.ts",
+    "src/data/dataTypes.ts",
+    "src/data/database.ts",
+    "src/data/migrations.ts",
+    "src/data/persistenceLayer.ts",
+    "src/distributed/clusterCoordinator.ts",
+    "src/distributed/distributedTypes.ts",
+    "src/events/**/*.ts",
+    "src/integrations/**/*.ts",
+    "src/performance/performanceService.ts",
+    "src/performance/performanceTypes.ts",
+    "src/security/securityService.ts",
+    "src/security/securityTypes.ts",
+    "src/services/geminiService.ts",
+    "src/sre/sreService.ts",
+    "src/sre/sreTypes.ts",
+    "src/components/BusinessIntelligenceView.tsx",
+    "src/components/CommandCenterHealth.tsx",
+    "src/components/ExternalIntegrationsPanel.tsx",
+    "src/utils/agentOrchestrator.ts",
+    "src/utils/agentSchemas.ts",
+    "src/utils/evaluationEngine.ts",
+    "src/utils/memoryEngine.ts",
+    "src/utils/observability.ts",
+    "src/utils/ragEngine.ts",
+    "src/utils/recoveryEngine.ts",
+    "src/utils/toolRegistry.ts",
+    "tests/workflow_test.ts"
+  ]
+}

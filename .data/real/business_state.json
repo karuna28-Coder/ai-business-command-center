@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "workspaceId": "real",
+  "namespace": "business_state",
+  "updatedAt": "2026-09-29T04:00:12.463Z",
+  "data": {
+    "company": "Real Corp"
+  }
+}

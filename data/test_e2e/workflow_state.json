@@ -1,0 +1,454 @@
+{
+  "brief": {
+    "what_i_sell": "AI resume analysis and career preparation service",
+    "who_it_is_for": "College students and fresh graduates",
+    "where_customers_are": "India, online",
+    "budget_and_time": "₹0 budget, 2 hours per day",
+    "unfair_advantage": "AI/ML development skills and ability to build the product myself",
+    "thirty_day_goal": "Validate the service with 5 interested users"
+  },
+  "optional_research_notes": "",
+  "real_lead": {
+    "company_or_person_name": "",
+    "profile_or_website_url": "",
+    "relevant_info": "",
+    "why_fit": "",
+    "name": "Elena Rostova",
+    "company": "Test Company",
+    "title": "Hiring Coordinator [TEST PROSPECT]",
+    "website_or_profile": "https://example.com",
+    "observed_pain_point": "Test prospect interested in improving hiring workflow and reviewing college resumes."
+  },
+  "stage_statuses": {
+    "research": "approved",
+    "product": "approved",
+    "leads": "approved",
+    "content": "approved",
+    "ads": "approved",
+    "sales": "approved",
+    "operations": "pending"
+  },
+  "approved_stages": [
+    "research",
+    "product",
+    "leads",
+    "content",
+    "ads",
+    "sales"
+  ],
+  "stage_outputs": {
+    "research": {
+      "trends": [
+        "Increased adoption of AI in recruitment processes (Applicant Tracking Systems - ATS) requiring resumes to be AI-optimized.",
+        "Growing competition for entry-level jobs in India, driving demand for professional career preparation services among college students and fresh graduates.",
+        "Shift towards online, accessible, and personalized career guidance tools, moving away from expensive traditional counseling."
+      ],
+      "competitors": [
+        {
+          "name": "Naukri.com (Resume Writing Services)",
+          "offering": "Professional resume writing services, resume spotlight (increased visibility on their job portal).",
+          "price": "₹2,000 - ₹5,000+ for resume writing packages.",
+          "praise": "Professional writers, increased visibility on the Naukri platform.",
+          "complaints": "Can be generic, not always deeply personalized for specific roles, expensive for students.",
+          "source": "Naukri.com website"
+        },
+        {
+          "name": "LinkedIn (Premium Career)",
+          "offering": "Enhanced job search, applicant insights, learning courses, direct messaging recruiters, profile optimization suggestions.",
+          "price": "Approx. ₹1,400 - ₹2,000/month for Premium Career subscription.",
+          "praise": "Extensive professional network, direct job applications, valuable insights into application performance.",
+          "complaints": "High monthly cost, not a direct resume analysis tool, can be overwhelming with features.",
+          "source": "LinkedIn.com"
+        },
+        {
+          "name": "Resume.io / Zety (Online Resume Builders)",
+          "offering": "User-friendly resume templates, basic content suggestions, some offer basic resume scoring/checks.",
+          "price": "Freemium model, paid subscriptions for full features (e.g., $2.95 for 7 days, then $23.95/month or similar).",
+          "praise": "Easy to use, professional-looking templates, quick resume generation.",
+          "complaints": "Limited customization on free tier, recurring subscription costs, generic advice, not deeply analytical.",
+          "source": "Resume.io, Zety.com"
+        },
+        {
+          "name": "Career Launcher / IMS (Career Counseling & Prep)",
+          "offering": "Comprehensive career guidance, interview preparation, soft skills training, sometimes resume workshops as part of broader programs.",
+          "price": "Part of larger course fees, often ₹10,000 - ₹50,000+ for full programs.",
+          "praise": "Structured approach, experienced mentors, holistic development.",
+          "complaints": "Very expensive, not always highly personalized for individual job applications, time-consuming.",
+          "source": "Career Launcher, IMS India websites"
+        }
+      ],
+      "customer_problems": [
+        "Resumes not passing initial AI screenings (ATS) due to lack of optimization.",
+        "Difficulty in tailoring resumes for specific job descriptions and industries, leading to generic applications.",
+        "Poor formatting and content structure, making resumes unprofessional and hard to read.",
+        "Uncertainty about which skills and keywords are most relevant to highlight for desired roles.",
+        "Lack of comprehensive interview preparation, including mock interviews and behavioral question guidance."
+      ],
+      "demand_signals": "People are already paying for resume writing services (Naukri.com), premium job search features (LinkedIn), and comprehensive career counseling (Career Launcher). This indicates a willingness to invest in career advancement tools. However, many free, generic resume builders also exist, suggesting a segment of users prefers not to pay.",
+      "gap": "Current solutions are either expensive and generic, or affordable but lack deep, personalized AI-driven analysis and comprehensive career preparation tailored specifically for the Indian entry-level job market.",
+      "verdict": {
+        "market_rating": "Medium",
+        "single_biggest_risk": "User willingness to pay for an AI-driven service when many free/cheaper options (even if less effective) exist, especially given the target audience's budget constraints.",
+        "summary": "The market for career preparation services for Indian students is active and competitive, with existing demand for resume and interview help. The key challenge will be demonstrating superior, personalized value over free tools and traditional services at a price point students are willing to pay."
+      }
+    },
+    "product": {
+      "ideas": [
+        {
+          "idea_number": 1,
+          "name": "AI Resume Optimizer for ATS & Keywords",
+          "description": "An AI tool that analyzes a student's resume against a specific job description to identify ATS compatibility issues, missing keywords, and formatting problems, providing clear, actionable suggestions for improvement.",
+          "scores": {
+            "demand": 5,
+            "ease": 4,
+            "profit_potential": 4,
+            "fit": 5,
+            "speed": 4
+          },
+          "total_score": 22
+        },
+        {
+          "idea_number": 2,
+          "name": "AI Mock Interview & Feedback Platform",
+          "description": "An AI-powered platform that simulates job interviews, records user responses, and provides instant feedback on content, clarity, and common behavioral questions, helping students practice effectively.",
+          "scores": {
+            "demand": 4,
+            "ease": 3,
+            "profit_potential": 4,
+            "fit": 4,
+            "speed": 3
+          },
+          "total_score": 18
+        },
+        {
+          "idea_number": 3,
+          "name": "AI-Driven Resume & Cover Letter Tailor",
+          "description": "A service where users upload their existing resume and a target job description, and the AI generates a highly optimized, tailored resume and a custom cover letter, highlighting relevant skills and experiences.",
+          "scores": {
+            "demand": 5,
+            "ease": 3,
+            "profit_potential": 5,
+            "fit": 5,
+            "speed": 3
+          },
+          "total_score": 21
+        },
+        {
+          "idea_number": 4,
+          "name": "Free 'Resume Health Check' + Premium Deep Dive",
+          "description": "A free online tool offering a quick AI-powered 'health check' on a resume (e.g., score for keywords, formatting, length) with basic tips, acting as a lead magnet for a paid, in-depth AI analysis and personalized recommendations.",
+          "scores": {
+            "demand": 5,
+            "ease": 5,
+            "profit_potential": 4,
+            "fit": 5,
+            "speed": 5
+          },
+          "total_score": 24
+        },
+        {
+          "idea_number": 5,
+          "name": "AI-Powered Career Path & Skill Gap Analyzer",
+          "description": "An AI tool that analyzes a student's resume, academic background, and career interests to suggest potential job roles, identify skill gaps, and recommend relevant online courses or projects to build a stronger profile.",
+          "scores": {
+            "demand": 3,
+            "ease": 2,
+            "profit_potential": 3,
+            "fit": 3,
+            "speed": 2
+          },
+          "total_score": 13
+        }
+      ],
+      "recommended_offer": {
+        "name": "AI Resume Health Check & Optimization",
+        "why_recommended": "This offer provides immediate value with a free 'health check' to attract users and validate demand, directly addressing the market's 'willingness to pay' risk. It leverages core AI/ML skills for the deeper, paid optimization service, aligning perfectly with the business's unfair advantage and target audience's needs for ATS and keyword optimization. It's highly feasible for a quick MVP within the given time and budget constraints for validation.",
+        "customer_facing_paragraph": "Are you a college student or recent graduate in India looking to improve your resume's chances with recruiters and AI screening systems? Our AI Resume Health Check offers a quick, free analysis of your resume, providing an instant score and basic tips for improvement. For a more comprehensive review, our premium optimization service uses advanced AI to analyze your resume against specific job descriptions, identifying potential ATS keywords, formatting issues, and content gaps, offering actionable suggestions to enhance your application.",
+        "things_to_confirm": [
+          "[CHECK] Confirm the specific features and depth of feedback users expect from the 'free health check' to ensure it's valuable enough to attract interest.",
+          "[CHECK] Confirm the price point and specific value proposition for the 'premium deep dive' that college students and fresh graduates in India are willing to pay for.",
+          "[CHECK] Confirm the most effective online channels in India to reach college students and fresh graduates for initial validation and user acquisition."
+        ]
+      }
+    },
+    "leads": {
+      "search_plan_for_20_leads": [
+        "Step 1: Identify 5 individual student/recent graduate leads on LinkedIn. Search for profiles of final year students or recent graduates (within 1-2 years) in India who explicitly mention 'looking for jobs', 'seeking internships', 'resume help', or 'interview preparation' in their headlines, summaries, or posts. Prioritize those who have recently posted about job search challenges or asked for resume feedback. Record their LinkedIn profile URLs and observed pain points.",
+        "Step 2: Identify 10 additional leads by expanding to Facebook Groups and university career services. For Facebook, join relevant Indian student/job search groups (e.g., 'Indian Students Job Search', 'Freshers Jobs India'). Look for individuals posting questions or concerns about resumes, ATS, or interviews. For university career services, search for official university websites in India (e.g., IITs, NITs, top private universities) and locate their 'Placement Cell' or 'Career Services' pages. Identify the name and title of the Placement Officer or Career Counselor if publicly available, and record the university's career services page URL.",
+        "Step 3: Complete the remaining 5 leads and verify all 20. Revisit LinkedIn and Facebook groups, applying more specific filters (e.g., specific cities like Bangalore, Mumbai, Delhi, or specific fields like 'B.Tech student looking for software job'). For university leads, ensure you have a direct link to their career services page. For individual leads, confirm they are still actively seeking opportunities or recently graduated. Populate the lead sheet template with all required information, ensuring each entry is a real, publicly identifiable individual or university department matching the criteria."
+      ],
+      "public_sources": [
+        {
+          "source_name": "LinkedIn",
+          "url_or_access": "Access via linkedin.com (free account required). Use the search bar and filters for 'People', 'Posts', and 'Universities'.",
+          "why_best": "LinkedIn is the primary professional networking platform in India, ideal for finding individual students, recent graduates, and university career services professionals who are actively engaged in career development and job seeking."
+        },
+        {
+          "source_name": "Facebook Groups",
+          "url_or_access": "Access via facebook.com (free account required). Use the search bar to find public and private groups related to 'Indian students', 'job search India', 'freshers jobs', 'career advice India'.",
+          "why_best": "Facebook hosts numerous active student communities and job search groups in India where individuals frequently share their challenges, ask for advice, and seek resources related to resumes and interviews."
+        },
+        {
+          "source_name": "University Websites / Placement Portals",
+          "url_or_access": "Access via Google search (e.g., 'IIT Delhi Placement Cell', 'Mumbai University Career Services'). Look for official .ac.in or .edu domains.",
+          "why_best": "Directly identifies university career services departments and placement officers, who are key gatekeepers and influencers for reaching large numbers of college students and fresh graduates."
+        }
+      ],
+      "search_queries": [
+        "site:linkedin.com/in/ (student OR \"recent graduate\") AND India AND (\"job search\" OR \"internship search\" OR \"resume help\" OR \"ATS friendly\")",
+        "site:linkedin.com/posts/ (student OR \"final year\") AND India AND (\"resume feedback\" OR \"interview prep\" OR \"job application issues\")",
+        "site:facebook.com/groups/ (Indian students OR freshers) AND (\"job search\" OR \"resume tips\" OR \"career advice\")",
+        "site:.ac.in OR site:.edu (India AND \"placement cell\" OR \"career services\" OR \"training and placement officer\")"
+      ],
+      "qualification_criteria": {
+        "must_have": [
+          "Currently a college student (final year preferred) or a recent graduate (within 1-2 years) based in India.",
+          "Actively seeking jobs or internships, or has recently expressed difficulty in their job search.",
+          "Publicly expresses pain points related to resume optimization (e.g., 'ATS issues', 'not getting calls', 'resume feedback needed') or interview preparation."
+        ],
+        "good_to_have": [
+          "Engaged in career-related discussions or groups online.",
+          "Studying in a field with high competition for entry-level roles (e.g., Engineering, Management, Computer Science).",
+          "For university leads: The university has a large student body and an active placement cell."
+        ],
+        "disqualifiers": [
+          "Not based in India or not targeting the Indian job market.",
+          "Already employed in a stable, desired role and not actively seeking new opportunities.",
+          "No visible indication of job search activity or resume/interview-related pain points.",
+          "For university leads: No public contact information or a very small, niche institution not relevant to the target market."
+        ]
+      },
+      "lead_sheet_template": {
+        "columns": [
+          "Individual / Organization Name",
+          "Public Profile / Website URL",
+          "Key Contact Type (e.g., Student, Recent Grad, Placement Officer, Career Counselor)",
+          "Observed Pain / Trigger (e.g., 'Asked for resume review', 'Posted about ATS failure', 'University placement cell')",
+          "Fit Score (1-5, 5 being perfect fit)",
+          "Status (Identified / Contacted / In Dialogue)",
+          "Notes (e.g., specific post link, university details)"
+        ],
+        "how_to_use": "Maintain this sheet diligently. For each potential lead, record their name (or organization name), a direct link to their public profile or the relevant university page, and clearly state their role/type. Crucially, document the specific observation (post, comment, university service) that indicates their need for resume/career prep. Assign a fit score based on the qualification criteria. Update the status as you progress. DO NOT include private contact information; only publicly available URLs and observations are permitted. All entries must be verifiable real-world entities."
+      }
+    },
+    "content": {
+      "seven_content_ideas_with_hooks": [
+        {
+          "day": 1,
+          "topic": "Understanding ATS and why your resume gets rejected.",
+          "hook": "Is your resume disappearing into a black hole? It's probably not you, it's the ATS."
+        },
+        {
+          "day": 2,
+          "topic": "How to find and use keywords recruiters (and AI) are looking for.",
+          "hook": "Unlock the secret language of job descriptions: The keywords that get your resume noticed."
+        },
+        {
+          "day": 3,
+          "topic": "Common resume formatting mistakes that turn off recruiters.",
+          "hook": "Stop sabotaging your job applications! 3 resume formatting errors you need to fix NOW."
+        },
+        {
+          "day": 4,
+          "topic": "Tailoring your resume for every job application (the smart way).",
+          "hook": "Applying with one generic resume? Here's why you're missing out on interviews."
+        },
+        {
+          "day": 5,
+          "topic": "Highlighting your skills effectively for entry-level roles.",
+          "hook": "Got skills but no experience? Learn how to make your resume shine even as a fresher."
+        },
+        {
+          "day": 6,
+          "topic": "Beyond the resume: What's next after you hit 'submit'?",
+          "hook": "Resume submitted. Now what? The crucial steps freshers miss after applying for a job."
+        },
+        {
+          "day": 7,
+          "topic": "Get an instant AI health check for your resume.",
+          "hook": "Curious if your resume is ATS-ready? Get a FREE AI score and tips in seconds!"
+        }
+      ],
+      "complete_video_script": {
+        "title": "Is Your Resume Failing the AI Test?",
+        "target_duration": "45-60 seconds",
+        "hook_0_to_5s": "(Visual: Frustrated student staring at laptop, many job tabs open) Applying to dozens of jobs but hearing nothing back? Your resume might be failing the first test: the AI screen.",
+        "body_5_to_40s": "(Visual: Overlay of ATS scanning a resume, highlighting missing keywords) Most companies use AI (Applicant Tracking Systems) to filter resumes *before* a human even sees them. If your resume isn't optimized for these systems, it's getting rejected automatically. Generic templates, missing keywords, poor formatting – these are silent killers for fresh graduates in India trying to land their dream job. Imagine spending hours crafting applications, only for them to vanish into a digital black hole. (Visual: Quick cuts of different job descriptions, then a resume with highlighted sections for optimization) You need a resume that speaks to both AI and human recruiters, tailored for *your* target roles.",
+        "solution_and_cta_40_to_60s": "(Visual: Screen showing the AI Resume Health Check landing page, clear call to action text) That's why we created the AI Resume Health Check. Get a FREE instant score and basic tips on your resume's ATS readiness. Just upload your resume, and our AI will tell you exactly where you stand. Stop guessing, start getting noticed. Click the link in bio to get your FREE AI Resume Health Check today!"
+      },
+      "complete_social_post": {
+        "platform": "LinkedIn",
+        "headline_hook": "🚨 Freshers & Grads: Is your resume getting ghosted by AI?",
+        "full_post_body": "You've spent hours perfecting your resume, but are you still struggling to get interview calls? You're not alone.\n\nThe truth is, most companies in India use AI (Applicant Tracking Systems) to screen resumes *before* they ever reach a human recruiter. If your resume isn't optimized for these systems, it's getting automatically rejected.\n\nCommon pitfalls include:\n❌ Missing crucial keywords\n❌ Poor formatting that confuses AI\n❌ Generic content not tailored to the job\n\nImagine applying to 50 jobs, only for 45 of them to be filtered out by a machine. Frustrating, right?\n\nWe're here to help. Get an instant, FREE AI Resume Health Check! Our tool analyzes your resume for ATS compatibility, identifies potential issues, and gives you basic tips to improve your score. It's quick, it's free, and it's your first step to beating the AI gatekeepers.\n\nStop guessing and start getting noticed.\n#ResumeTips #JobSearchIndia #Freshers #CollegeGraduates #ATSResume #CareerAdvice #AIResume",
+        "call_to_action": "Ready to see how your resume stacks up? Get your FREE AI Health Check now! [Link to your service]"
+      },
+      "complete_email": {
+        "subject_line": "Your Resume vs. The AI Gatekeeper: Are You Winning?",
+        "preview_text": "Discover why your applications might be getting rejected by AI before recruiters even see them.",
+        "full_email_body": "Hi [Name],\n\nAre you a college student or recent graduate in India, tirelessly applying for jobs and internships, only to hear crickets? You're putting in the effort, but the results aren't matching. It's incredibly frustrating, and you're not alone in feeling this way.\n\nThe hidden truth for many job seekers today is the 'AI Gatekeeper.' Most companies use Applicant Tracking Systems (ATS) – essentially AI software – to scan and filter resumes. If your resume isn't optimized for these systems, it often gets rejected automatically, long before a human recruiter ever lays eyes on it.\n\nThis means:\n*   Crucial keywords are missing.\n*   Formatting might be unreadable by AI.\n*   Your skills aren't highlighted in a way the system understands.\n\nWe understand how disheartening this can be. That's why we've developed the **AI Resume Health Check & Optimization service** specifically for students and fresh graduates like you in India.\n\n**Start with our FREE AI Resume Health Check.**\nUpload your resume, and our AI will provide an instant score and basic, actionable tips to improve its ATS compatibility. It's a quick, no-obligation way to understand your resume's strengths and weaknesses against modern screening systems.\n\nFor those ready for a deeper dive, our premium optimization service offers comprehensive AI analysis against specific job descriptions, identifying exact keywords, formatting issues, and content gaps, giving you tailored suggestions to significantly boost your chances.\n\nDon't let AI be the reason your dream job slips away. Take control of your job search today.\n\nBest regards,\n\n[Your Name/Service Name]\nYour AI Career Partner",
+        "call_to_action": "Get your FREE AI Resume Health Check here: [Link to your service]"
+      },
+      "five_alternative_hooks": [
+        "What if everything you've been taught about resumes is costing you job interviews?",
+        "Endless applications, zero calls? The hidden reason your resume isn't making the cut.",
+        "Every generic resume you send is another lost opportunity. Stop wasting your time.",
+        "From 'Application Black Hole' to 'Interview Invites': The AI secret to resume success.",
+        "Myth: Recruiters read every resume. Reality: AI reads it first. Here's how to beat the bots."
+      ]
+    },
+    "ads": {
+      "ad_concepts": [
+        {
+          "concept_number": 1,
+          "concept_name": "Problem-Solution: Overcoming ATS & Generic Resumes",
+          "hook": "Endless applications, zero calls? The hidden reason your resume isn't making the cut.",
+          "copy": "Many talented students and fresh graduates in India face a frustrating job search. You send out countless resumes, but hear nothing back. The problem? Most traditional resumes aren't optimized for today's AI screening systems. Our AI Resume Health Check offers a quick, free analysis to instantly score your resume and provide basic tips. Stop guessing and start getting noticed. For a deeper dive, our premium service uses advanced AI to identify ATS keywords and content gaps, giving you actionable suggestions to enhance your application and potentially increase your interview chances [CHECK].",
+          "headline": "Stop Wasting Applications: Get Your Free AI Resume Health Check.",
+          "visual_concept": "Split-screen image: one side shows a frustrated student looking at a laptop with 'Rejected' emails, the other side shows a simplified dashboard with a 'Resume Score' and 'Tips.'",
+          "targeting": "Platform: LinkedIn, Facebook. Demographic: India, Age 20-25 (college students, recent graduates). Interests/Keywords: 'Job search India', 'Fresher jobs', 'Career advice India', 'Resume writing', 'ATS', 'Placement cell', 'University student', 'Engineering student India', 'MBA student India'."
+        },
+        {
+          "concept_number": 2,
+          "concept_name": "Myth-Buster: AI Reads Your Resume First",
+          "hook": "Myth: Recruiters read every resume. Reality: AI reads it first. Here's how to beat the bots.",
+          "copy": "Think a human recruiter is the first to see your resume? [CHECK] Often, it's an Applicant Tracking System (ATS) that scans for keywords and formatting. If your resume isn't optimized for AI, it might never reach human eyes. Our AI Resume Health Check gives you a free instant score and tips to make your resume ATS-friendly. Learn how to craft a resume that passes the AI gatekeepers and stands out. Upgrade to our premium service for AI-driven optimization tailored to specific job descriptions, helping you potentially secure more interviews [CHECK].",
+          "headline": "Beat the Bots: Free AI Resume Scan for Indian Freshers.",
+          "visual_concept": "Short animated video or infographic. First frame: 'Myth: Human reads resume.' Second frame: 'Reality: AI reads resume first' with a robot icon scanning text. Third frame: 'Solution: Our AI tool' with a checkmark.",
+          "targeting": "Platform: LinkedIn, Facebook. Demographic: India, Age 20-25. Interests/Keywords: 'ATS resume', 'AI in recruitment', 'Job application tips', 'Career development', 'Entry-level jobs India', 'Graduate jobs', 'Campus placements'."
+        },
+        {
+          "concept_number": 3,
+          "concept_name": "Direct Offer: Instant AI Resume Health Check",
+          "hook": "From 'Application Black Hole' to 'Interview Invites': The AI secret to resume success.",
+          "copy": "Tired of sending resumes into the void? Get instant clarity on your resume's strengths and weaknesses with our FREE AI Resume Health Check. Just upload your resume, get an instant score, and receive basic improvement tips in minutes. No waiting, no guesswork. It’s the fastest way to see if your resume is ready for the Indian job market. Ready for a deeper dive? Our premium AI optimization service provides detailed, actionable feedback to align your resume with specific job requirements and potentially boost your chances [CHECK].",
+          "headline": "Instant Resume Score: Free AI Health Check for Indian Graduates.",
+          "visual_concept": "A clean, modern graphic showing a laptop screen with a prominent 'Upload Resume' button and a progress bar quickly filling up, followed by a 'Your Score: 85%' display.",
+          "targeting": "Platform: LinkedIn, Facebook. Demographic: India, Age 20-25. Interests/Keywords: 'Quick resume review', 'Free resume analysis', 'Job readiness', 'Career advice for students', 'Indian job market', 'Placement assistance', 'Skill development'."
+        }
+      ],
+      "seven_day_testing_plan": [
+        {
+          "day_range": "Day 1-2",
+          "action": "Launch all 3 concepts on chosen platforms (e.g., LinkedIn posts, Facebook group posts, personal network shares). If a lean budget becomes available, launch as paid ads with a small daily budget per concept.",
+          "metric_to_watch": "For organic: Engagement Rate (likes, comments, shares) and direct message inquiries. For paid (if applicable): Click-Through Rate (CTR) and Cost Per Click (CPC)."
+        },
+        {
+          "day_range": "Day 3-4",
+          "action": "Identify the concept with the lowest engagement/inquiries (organic) or lowest CTR/highest CPC (paid). Stop promoting that angle. Focus efforts on the top 2 performing concepts.",
+          "metric_to_watch": "Engagement and quality of initial inquiries/landing page visits."
+        },
+        {
+          "day_range": "Day 5-6",
+          "action": "Create and test 2 new hook variations for the winning concept(s). Post these variations organically or, if budget allows, run A/B tests on paid platforms.",
+          "metric_to_watch": "Conversion or lead inquiry rate (e.g., sign-ups for free health check, direct messages asking for more info)."
+        },
+        {
+          "day_range": "Day 7",
+          "action": "Final review of total inquiries/interested users. Assess the quality of interactions and potential for conversion to premium service. Decide whether to proceed with manual sales conversations based on the 5 interested user goal.",
+          "metric_to_watch": "Overall lead quality and number of qualified conversations/interested users."
+        }
+      ],
+      "testing_budget_recommendation": "While the requested framework is for paid advertising, the current budget is ₹0. The plan above outlines how to test these concepts organically. If a lean budget becomes available, a total of ₹5,000-₹10,000 (approximately $60-$120 USD) for 7 days would allow for basic paid ad testing (e.g., ₹200-₹500 daily per concept).",
+      "unprovable_claims_to_verify": [
+        "[CHECK] 'potentially increase your interview chances' (Concept 1)",
+        "[CHECK] 'Think a human recruiter is the first to see your resume?' (Concept 2)",
+        "[CHECK] 'helping you potentially secure more interviews' (Concept 2)",
+        "[CHECK] 'potentially boost your chances' (Concept 3)"
+      ]
+    },
+    "sales": {
+      "status": "LEAD_QUALIFIED_AND_CUSTOMIZED",
+      "lead_qualification": {
+        "lead_name": "Elena Rostova",
+        "fit_rating": "Moderate Fit",
+        "qualification_rationale": "Elena's stated interest in 'improving hiring workflow and reviewing college resumes' aligns with the ultimate goal of our service: to produce higher quality, ATS-optimized resumes from college students. While our approved offer is directly for students (B2C), Elena could be a valuable contact as a recruiter, career services professional, or educator who might recommend our service to students, or benefit from the improved quality of resumes she receives. Her focus on 'college resumes' specifically targets our demographic, making her a potential influencer or channel partner rather than a direct end-user.",
+        "key_leverage_points": [
+          "Her interest in 'improving hiring workflow' can be addressed by how our service improves the 'input' (student resumes) into her process.",
+          "Her focus on 'reviewing college resumes' directly connects to our target audience and the problem our service solves for them.",
+          "The potential for our service to indirectly make her job easier by increasing the quality of applications she receives."
+        ]
+      },
+      "personalized_outreach_message": {
+        "channel": "LinkedIn",
+        "subject_line": "Improving College Graduate Resume Quality & Hiring Workflow",
+        "message_body": "Hi Elena,\n\nI noticed your interest in improving hiring workflows and reviewing college resumes. It's a critical area, especially with the increasing volume of applications from fresh graduates.\n\nMy team is developing an AI-powered service specifically designed to help college students and recent graduates in India optimize their resumes for today's hiring landscape, including ATS and keyword optimization. Our goal is to help them present their skills more effectively, which ultimately could lead to a more streamlined review process for professionals like yourself.\n\nWe're currently offering a free 'AI Resume Health Check' that provides instant feedback and basic tips. I thought this might be relevant to your work, either as a tool you might consider recommending to students you advise, or simply to understand the kind of insights students are receiving to improve their applications.\n\nWould you be open to a brief chat to explore how this approach might align with your goals for improving resume quality from college applicants?",
+        "call_to_action": "Would you be open to a brief chat to explore how this approach might align with your goals for improving resume quality from college applicants?"
+      },
+      "follow_up_message": {
+        "timing": "3-4 days after initial outreach",
+        "subject_line": "Re: Improving College Graduate Resume Quality & Hiring Workflow",
+        "message_body": "Hi Elena,\n\nHope this message finds you well.\n\nJust wanted to gently follow up on my previous message regarding our AI Resume Health Check service for college students and recent graduates. I understand you're focused on improving hiring workflows and reviewing college resumes, and I believe our tool could be a valuable resource in ensuring students submit more polished, ATS-friendly applications.\n\nWe're seeing a lot of interest in how AI can help students bridge the gap between their skills and what recruiters are looking for. If you're curious, I'd be happy to share a quick overview of how our free Health Check works, or even provide a hypothetical example of the kind of feedback a student receives.\n\nNo pressure at all, but if this sparks any interest, let me know if a quick 10-minute call next week might work for you."
+      },
+      "top_three_objections": [
+        {
+          "objection": "This isn't for me; it's for students. I'm not a student.",
+          "recommended_response": "You're absolutely right, Elena, our primary users are college students and recent graduates. However, we've found that professionals involved in hiring or career services often find value in understanding how students are preparing their resumes, or even in recommending a tool that helps students submit stronger applications. Our goal is to improve the quality of resumes you receive, making your review process more efficient."
+        },
+        {
+          "objection": "I already have a process/tool for reviewing resumes and managing my hiring workflow.",
+          "recommended_response": "That's great to hear you have an established process. Our service isn't designed to replace your internal tools, but rather to enhance the quality of resumes *before* they reach your desk. By empowering students to optimize their own resumes with AI-driven feedback, we aim to reduce the time you spend sifting through less-optimized applications, allowing you to focus on truly qualified candidates. It's about improving the input into your existing workflow."
+        },
+        {
+          "objection": "I don't have time to evaluate new tools or recommendations right now.",
+          "recommended_response": "I completely understand, time is precious, especially when managing hiring workflows. That's precisely why our free 'AI Resume Health Check' is designed to be quick and self-serve for students. For you, it would simply be a matter of a brief overview to see the kind of value it provides. If it aligns with your goals, it could be a low-effort way to potentially improve the quality of applications you receive without adding significant work to your plate."
+        }
+      ],
+      "assumptions_warning": "[CHECK] The lead's geographic location and specific context for 'reviewing college resumes' are not provided. The outreach assumes her interest is relevant to college students and fresh graduates in India, where our service operates."
+    }
+  },
+  "approval_history": [
+    {
+      "stage": "research",
+      "decision": "approved",
+      "reviewer": "Human Reviewer",
+      "timestamp": "2026-09-16T09:53:29.762671+00:00",
+      "notes": "Approved market research on Indian fresh graduates",
+      "revision_feedback": null
+    },
+    {
+      "stage": "product",
+      "decision": "approved",
+      "reviewer": "Human Reviewer",
+      "timestamp": "2026-09-16T09:53:55.718951+00:00",
+      "notes": "Approved ₹0 AI career preparation offer",
+      "revision_feedback": null
+    },
+    {
+      "stage": "leads",
+      "decision": "approved",
+      "reviewer": "Human Reviewer",
+      "timestamp": "2026-09-16T09:54:11.778088+00:00",
+      "notes": "Approved search queries for Indian college groups",
+      "revision_feedback": null
+    },
+    {
+      "stage": "content",
+      "decision": "approved",
+      "reviewer": "Human Reviewer",
+      "timestamp": "2026-09-16T09:54:33.951314+00:00",
+      "notes": "Approved content calendar and scripts",
+      "revision_feedback": null
+    },
+    {
+      "stage": "ads",
+      "decision": "approved",
+      "reviewer": "Human Reviewer",
+      "timestamp": "2026-09-16T09:55:15.703719+00:00",
+      "notes": "Approved lean advertising concepts",
+      "revision_feedback": null
+    },
+    {
+      "stage": "sales",
+      "decision": "approved",
+      "reviewer": "Human Reviewer",
+      "timestamp": "2026-09-16T09:55:36.621665+00:00",
+      "notes": "Approved personalized sales outreach for test lead",
+      "revision_feedback": null
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-09-16T09:53:09.004770+00:00",
+    "last_updated": "2026-09-16T09:55:36.621685+00:00",
+    "workflow_version": "1.0.0"
+  }
+}

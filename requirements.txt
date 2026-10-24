@@ -1,0 +1,17 @@
+# Core AI & LLM SDK
+google-genai>=2.0.0
+
+# Data Validation & State Management
+pydantic>=2.0.0
+
+# Environment Configuration
+python-dotenv>=1.0.0
+
+# Web UI Dashboard
+streamlit>=1.30.0
+
+# Terminal UI & Formatting
+rich>=13.0.0
+
+# Testing & Quality Assurance
+pytest>=8.0.0
