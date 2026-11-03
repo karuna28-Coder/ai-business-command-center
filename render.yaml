@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: nexusos-command-center
+    runtime: node
+    plan: free
+    region: ohio
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_PROVIDER
+        value: postgres
+      - key: DB_SSL
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: LOG_LEVEL
+        value: info
+      - key: CORS_ORIGIN
+        value: "*"
+      - key: CLUSTER_EXECUTION_MODE
+        value: LOCAL_SINGLE_NODE
+      - key: CLUSTER_NODE_ID
+        value: render-primary-1
+      - key: DISTRIBUTED_MODE
+        value: "false"
+      - key: EVENT_BUS_PROVIDER
+        value: in_process
+      - key: EVENT_OUTBOX_ENABLED
+        value: "true"
